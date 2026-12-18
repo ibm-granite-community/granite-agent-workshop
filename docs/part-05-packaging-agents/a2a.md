@@ -1,5 +1,5 @@
 ---
-title: 5.2 Packaging Agents with A2A
+title: Packaging Agents with A2A
 description: Serve Granite agents over the Agent2Agent protocol and let them delegate work to each other
 logo: images/ibm-blue-background.png
 notebook: notebooks/06_packaging_a2a.ipynb
@@ -7,9 +7,9 @@ notebook: notebooks/06_packaging_a2a.ipynb
 
 # Packaging Agents with A2A
 
-In [5.1](mcp.md) you packaged *tools*: the caller picks the function and its arguments. The [Agent2Agent (A2A)](https://a2a-protocol.org) protocol packages *agents*: the caller states a goal in plain language, and the remote agent decides how to reach it with its own model, prompt and tools. The caller only sees the agent's card.
+In [Packaging Tools with MCP](mcp.md) you packaged *tools*: the caller picks the function and its arguments. The [Agent2Agent (A2A)](https://a2a-protocol.org) protocol packages *agents*: the caller states a goal in plain language, and the remote agent decides how to reach it with its own model, prompt and tools. The caller only sees the agent's card.
 
-In this lab you build four Granite agents with LangGraph, serve each one as its own A2A server, and have them book the same Atlanta trip as in 5.1:
+In this lab you build four Granite agents with LangGraph, serve each one as its own A2A server, and have them book the same Atlanta trip as in [Packaging Tools with MCP](mcp.md):
 
 ```text
             A2A client (notebook or A2A Inspector)
@@ -51,7 +51,7 @@ Total: $457
 
 ## Prerequisites
 
-This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your workstation is already set up: there is nothing to install. To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first. Doing [5.1](mcp.md) first helps, but is not required.
+This lab is a [Jupyter notebook](https://jupyter.org/). To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first. Doing [Packaging Tools with MCP](mcp.md) first helps, but is not required.
 
 The notebook starts four local servers on ports 10020 to 10023. Run the **Stop the servers** cell, or restart the kernel, before running it again.
 
@@ -61,12 +61,6 @@ The notebook starts four local servers on ports 10020 to 10023. Run the **Stop t
 [![Packaging Agents with A2A](https://colab.research.google.com/assets/colab-badge.svg "Open In Colab")]({{ extra.colab_url }}/blob/{{ extra.repo_branch }}/{{ notebook }}){:target="_blank"}
 
 Open the notebook in the way that matches where you are working:
-
-/// tab | Lab workstation
-
-In the JupyterLab file browser, open `granite-agent-workshop/{{ notebook }}`. If JupyterLab isn't running yet, see [Getting Started](../getting-started/README.md#open-jupyterlab).
-
-///
 
 /// tab | Colab
 

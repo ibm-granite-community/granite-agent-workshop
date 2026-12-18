@@ -1,5 +1,5 @@
 ---
-title: 6.3 Small Language Models
+title: Small Language Models
 description: Why and how to build agents on small language models
 logo: images/ibm-blue-background.png
 ---
@@ -19,7 +19,7 @@ The NVIDIA Research position paper [Small Language Models are the Future of Agen
 | Benefit | Why it matters for an agent |
 | :--- | :--- |
 | **Cost** | An agent is a loop: one user request can be ten or more model calls. Savings per call multiply with every step. |
-| **Latency** | Faster calls add up to a noticeably faster agent, and make multi-step patterns such as [2.2 Plan-and-Solve](../part-02-building-agents/plan-and-solve.md) practical. |
+| **Latency** | Faster calls add up to a noticeably faster agent, and make multi-step patterns such as [Plan-and-Solve](../part-02-building-agents/plan-and-solve.md) practical. |
 | **Local and private deployment** | A small model runs on a laptop, a single GPU or on-premises, so sensitive data never leaves your infrastructure. |
 | **Fine-tuning** | Specializing a small model on your tools and formats is fast and affordable. |
 | **Energy** | Fewer parameters mean less compute per token. |
@@ -30,8 +30,8 @@ Small models aren't simply smaller large models. Plan around their weaknesses:
 
 | Weakness | Mitigation |
 | :--- | :--- |
-| **Many tools at once** | Selection accuracy drops as the toolset grows. Show fewer tools per call with [2.4 ToolRAG](../part-02-building-agents/toolrag.md) or [2.3 Route-and-Solve](../part-02-building-agents/route-and-solve.md). |
-| **Long, noisy context** | Small models are more easily distracted. Keep the context focused with the strategies in [6.1 Context Engineering](context-engineering.md). |
+| **Many tools at once** | Selection accuracy drops as the toolset grows. Show fewer tools per call with [ToolRAG](../part-02-building-agents/toolrag.md) or [Route-and-Solve](../part-02-building-agents/route-and-solve.md). |
+| **Long, noisy context** | Small models are more easily distracted. Keep the context focused with the strategies in [Context Engineering](context-engineering.md). |
 | **Long-horizon planning** | Break the task into explicit steps, or use a larger model only for the planner. |
 | **Output format drift** | Use native function calling or constrained decoding (JSON schema, structured output), and validate every output in code. |
 | **Ambiguous instructions** | Be explicit. Short, concrete system prompts and one or two examples help a small model more than a large one. |
@@ -61,7 +61,7 @@ Small models are good at filling in a structure and less reliable at inventing o
 
 ### Specialize with fine-tuning
 
-When prompting isn't enough, fine-tune. Every call that your agent makes is a potential training example: log the calls (see [3. Observing Agents](../part-03-observing-agents/README.md)), keep the ones that succeeded, and use them to train a small model specialized for that step. Parameter-efficient methods such as LoRA keep this affordable. Re-run your [4. Testing Agents](../part-04-testing-agents/README.md) suite after every change to confirm the specialized model is actually better.
+When prompting isn't enough, fine-tune. Every call that your agent makes is a potential training example: log the calls (see [Observing Agents](../part-03-observing-agents/README.md)), keep the ones that succeeded, and use them to train a small model specialized for that step. Parameter-efficient methods such as LoRA keep this affordable. Re-run your [Testing Agents](../part-04-testing-agents/README.md) suite after every change to confirm the specialized model is actually better.
 
 ## Choosing a model size
 

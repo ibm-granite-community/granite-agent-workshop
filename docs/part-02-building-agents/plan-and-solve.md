@@ -1,5 +1,5 @@
 ---
-title: 2.2 Plan-and-Solve Agent
+title: Plan-and-Solve Agent
 description: Plan-and-Solve Agent
 logo: images/ibm-blue-background.png
 notebook: notebooks/01_Plan_Solve_Agent.ipynb
@@ -41,7 +41,7 @@ Plan-and-Solve needs the larger `granite4.2:8b` model. The notebook uses it from
 
 ## Prerequisites
 
-This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your workstation is already set up: there is nothing to install. To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
+This lab is a [Jupyter notebook](https://jupyter.org/). To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
 
 ## Lab
 
@@ -49,12 +49,6 @@ This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your wo
 [![Plan-and-Solve Agent](https://colab.research.google.com/assets/colab-badge.svg "Open In Colab")]({{ extra.colab_url }}/blob/{{ extra.repo_branch }}/{{ notebook }}){:target="_blank"}
 
 Open the notebook in the way that matches where you are working:
-
-/// tab | Lab workstation
-
-In the JupyterLab file browser, open `granite-agent-workshop/{{ notebook }}`. If JupyterLab isn't running yet, see [Getting Started](../getting-started/README.md#open-jupyterlab).
-
-///
 
 /// tab | Colab
 

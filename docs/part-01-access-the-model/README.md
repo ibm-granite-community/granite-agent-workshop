@@ -1,5 +1,5 @@
 ---
-title: 1. Access the Model
+title: Access the Model
 description: Warm-up notebook -- connect to Granite and run a first prompt
 logo: images/ibm-blue-background.png
 notebook: notebooks/00_access_the_model.ipynb
@@ -21,7 +21,7 @@ By the end of this notebook, you will have:
 
 ## Prerequisites
 
-This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your workstation is already set up: there is nothing to install, and a Replicate API token is already configured in the repository's `.env` file. To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) and [Setting up Replicate](#setting-up-replicate) first.
+This lab is a [Jupyter notebook](https://jupyter.org/). To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) and [Setting up Replicate](#setting-up-replicate) first.
 
 ## Lab
 
@@ -29,16 +29,6 @@ This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your wo
 [![Access the Model](https://colab.research.google.com/assets/colab-badge.svg "Open In Colab")]({{ extra.colab_url }}/blob/{{ extra.repo_branch }}/{{ notebook }}){:target="_blank"}
 
 Open the notebook in the way that matches where you are working:
-
-/// tab | Lab workstation
-
-In JupyterLab, open `granite-agent-workshop/notebooks/00_access_the_model.ipynb` in the file browser and run it. If JupyterLab isn't running yet, see [Getting Started](../getting-started/README.md#open-jupyterlab).
-
-/// note | Notebook fails?
-If the notebook can't reach a Granite model, for example with an authentication error from Replicate, check the token in your `.env` file: see [Setting up Replicate](#setting-up-replicate).
-///
-
-///
 
 /// tab | Colab
 
@@ -60,7 +50,7 @@ jupyter notebook {{ notebook }}
 
 `get_llm()` needs a Granite model served by an AI model runtime. [Replicate](https://replicate.com/) is a cloud platform that hosts and serves AI models for you. Several labs call Granite on Replicate, and it is the only option in Colab.
 
-On the lab workstation, the token is already in place: you only need this section if the notebook fails, or if you're working in Colab or on your own computer. In it you create a Replicate API token and make it available to the notebooks.
+In this section you create a Replicate API token and make it available to the notebooks.
 
 ### Create a Replicate API token
 
@@ -74,26 +64,12 @@ On the lab workstation, the token is already in place: you only need this sectio
 
 The notebooks read API keys from a `.env` file at the root of the repository.
 
-/// tab | Lab workstation
-
-The `.env` file already exists. Don't recreate it from the template, or you will lose the values already set up for you: open it to check or replace the token.
-
-```shell
-cd /root/granite-agent-workshop-tx2026/granite-agent-workshop
-```
-
-///
-
-/// tab | Your own computer
-
 Create it from the template, in the `granite-agent-workshop` folder you cloned in [Getting Started](../getting-started/README.md):
 
 ```shell
 cd granite-agent-workshop
 cp .env.example .env
 ```
-
-///
 
 Keep this terminal open: you will edit `.env` again when you [set up Langfuse](../part-03-observing-agents/README.md#setting-up-langfuse) in the Observing Agents lab.
 

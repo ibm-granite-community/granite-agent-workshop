@@ -1,5 +1,5 @@
 ---
-title: 2.4 ToolRAG Agent
+title: ToolRAG Agent
 description: ToolRAG Agent
 logo: images/ibm-blue-background.png
 notebook: notebooks/01_ToolRAG_Agent.ipynb
@@ -29,7 +29,7 @@ This dynamic filtering is different from [Route-and-Solve](route-and-solve.md) a
 
 ## Prerequisites
 
-This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your workstation is already set up: there is nothing to install. To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
+This lab is a [Jupyter notebook](https://jupyter.org/). To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
 
 ## Lab
 
@@ -37,12 +37,6 @@ This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your wo
 [![ToolRAG Agent](https://colab.research.google.com/assets/colab-badge.svg "Open In Colab")]({{ extra.colab_url }}/blob/{{ extra.repo_branch }}/{{ notebook }}){:target="_blank"}
 
 Open the notebook in the way that matches where you are working:
-
-/// tab | Lab workstation
-
-In the JupyterLab file browser, open `granite-agent-workshop/{{ notebook }}`. If JupyterLab isn't running yet, see [Getting Started](../getting-started/README.md#open-jupyterlab).
-
-///
 
 /// tab | Colab
 

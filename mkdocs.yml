@@ -6,7 +6,7 @@ site_author: IBM Research
 # Repository
 repo_name: granite-agent-workshop
 repo_url: https://github.com/jslecointre/granite-agent-workshop
-edit_uri: edit/tx-26-lab/docs
+edit_uri: edit/main/docs
 
 # Navigation
 nav:
@@ -15,26 +15,26 @@ nav:
     - About Granite: about-granite.md
   - Workshop:
     - Getting Started: getting-started/README.md
-    - 1. Access the Model: part-01-access-the-model/README.md
-    - 2. Building Agents:
+    - Access the Model: part-01-access-the-model/README.md
+    - Building Agents:
       - Overview: part-02-building-agents/README.md
-      - 2.1 Function Calling Agent: part-02-building-agents/function-calling.md
-      - 2.2 Plan-and-Solve Agent: part-02-building-agents/plan-and-solve.md
-      - 2.3 Route-and-Solve Agent: part-02-building-agents/route-and-solve.md
-      - 2.4 ToolRAG Agent: part-02-building-agents/toolrag.md
-      - 2.5 ReAct Agent: part-02-building-agents/react.md
-      - 2.6 Agent Harnesses: part-02-building-agents/agent-harness.md
-    - 3. Observing Agents: part-03-observing-agents/README.md
-    - 4. Testing Agents: part-04-testing-agents/README.md
-    - 5. Packaging Agents:
+      - Function Calling Agent: part-02-building-agents/function-calling.md
+      - Plan-and-Solve Agent: part-02-building-agents/plan-and-solve.md
+      - Route-and-Solve Agent: part-02-building-agents/route-and-solve.md
+      - ToolRAG Agent: part-02-building-agents/toolrag.md
+      - ReAct Agent: part-02-building-agents/react.md
+      - Agent Harnesses: part-02-building-agents/agent-harness.md
+    - Observing Agents: part-03-observing-agents/README.md
+    - Testing Agents: part-04-testing-agents/README.md
+    - Packaging Agents:
       - Overview: part-05-packaging-agents/README.md
-      - 5.1 Packaging Tools with MCP: part-05-packaging-agents/mcp.md
-      - 5.2 Packaging Agents with A2A: part-05-packaging-agents/a2a.md
-    - 6. Advanced Agent Topics:
+      - Packaging Tools with MCP: part-05-packaging-agents/mcp.md
+      - Packaging Agents with A2A: part-05-packaging-agents/a2a.md
+    - Advanced Agent Topics:
       - Overview: part-06-advanced-topics/README.md
-      - 6.1 Context Engineering: part-06-advanced-topics/context-engineering.md
-      - 6.2 Agent Security: part-06-advanced-topics/agent-security.md
-      - 6.3 Small Language Models: part-06-advanced-topics/slms.md
+      - Context Engineering: part-06-advanced-topics/context-engineering.md
+      - Agent Security: part-06-advanced-topics/agent-security.md
+      - Small Language Models: part-06-advanced-topics/slms.md
   - References:
     - Building Agents with Granite - From Prototype to Production: https://github.com/ibm-granite-community/granite-agent-cookbook/blob/main/building_agents.md
     - Testing agents: https://github.com/ibm-granite-community/granite-agent-cookbook/blob/main/testing_agents.md
@@ -95,7 +95,7 @@ extra:
     - icon: fontawesome/brands/dev
       link: https://dev.to/ibmdeveloper
   colab_url: https://colab.research.google.com/github/jslecointre/granite-agent-workshop
-  repo_branch: tx-26-lab
+  repo_branch: main
 
 # Extensions
 markdown_extensions:

@@ -8,27 +8,9 @@ logo: images/ibm-blue-background.png
 
 In this step you open JupyterLab and find the workshop notebooks.
 
-On the lab workstation, everything is set up for you: the workshop repository is already cloned and JupyterLab is already running. If you're using your own computer, follow the **Your own computer** tabs to clone the repository and start JupyterLab yourself.
+You will clone the workshop repository on your own computer and start JupyterLab yourself. If your computer doesn't have Git and Python 3.12 or 3.13, use [Google Colab](https://colab.research.google.com) instead: each lab page has an **Open in Colab** button.
 
 ## The workshop repository
-
-/// tab | Lab workstation
-
-The repository is already cloned on the `tx-26-lab` branch in `/root/granite-agent-workshop-tx2026/granite-agent-workshop`. There's nothing to do here.
-
-/// note | Repository missing?
-If the `granite-agent-workshop` folder isn't there, open a terminal and clone it:
-
-```shell
-cd /root/granite-agent-workshop-tx2026
-git clone --branch tx-26-lab https://github.com/jslecointre/granite-agent-workshop.git
-```
-
-///
-
-///
-
-/// tab | Your own computer
 
 It is recommended that you have:
 
@@ -56,46 +38,14 @@ uv python update-shell
 
 ///
 
-1. Clone the workshop repository on the `tx-26-lab` branch and `cd` into it:
+1. Clone the workshop repository and `cd` into it:
 
     ```shell
-    git clone --branch tx-26-lab https://github.com/jslecointre/granite-agent-workshop.git
+    git clone https://github.com/ibm-granite-community/granite-agent-workshop.git
     cd granite-agent-workshop
     ```
 
-///
-
 ## Open JupyterLab
-
-/// tab | Lab workstation
-
-1. JupyterLab is already running. In the browser, open <http://localhost:8888>.
-
-    /// note | Page doesn't load?
-    If JupyterLab isn't responding, open a terminal and start it from the workshop directory:
-
-    ```shell
-    cd /root/granite-agent-workshop-tx2026
-    uv run jupyter lab
-    ```
-
-    Wait for the `Jupyter Server ... is running at` message, then reload <http://localhost:8888>. Leave this terminal open: closing it stops JupyterLab.
-
-    ![Starting JupyterLab from a terminal](../images/getting-started/start_jupyterlab.png)
-
-    ///
-
-1. On the login page, enter the password `jupyterlab` and click **Log in**.
-
-    ![JupyterLab login page](../images/getting-started/login_jupyterlab.png)
-
-1. In the JupyterLab file browser, open `granite-agent-workshop/notebooks`. The notebooks are numbered in the order you will run them.
-
-1. Open the first notebook and run its first cell to confirm the kernel starts. If it fails, raise your hand now rather than during the first lab.
-
-///
-
-/// tab | Your own computer
 
 From the `granite-agent-workshop` folder you cloned above:
 
@@ -107,7 +57,7 @@ From the `granite-agent-workshop` folder you cloned above:
     uv sync
     ```
 
-    This creates a `.venv` folder from `pyproject.toml` and `uv.lock`, so you get the same package versions as the lab workstation.
+    This creates a `.venv` folder from `pyproject.toml` and `uv.lock`, so you get the workshop's locked package versions.
 
 1. Start JupyterLab and open the `notebooks` folder:
 
@@ -139,8 +89,6 @@ From the `granite-agent-workshop` folder you cloned above:
     ```shell
     jupyter lab
     ```
-
-///
 
 ///
 

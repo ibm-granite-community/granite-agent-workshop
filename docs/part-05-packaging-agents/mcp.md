@@ -1,5 +1,5 @@
 ---
-title: 5.1 Packaging Tools with MCP
+title: Packaging Tools with MCP
 description: Serve an agent's tools over the Model Context Protocol and use them from a Granite agent
 logo: images/ibm-blue-background.png
 notebook: notebooks/05_packaging_mcp.ipynb
@@ -23,7 +23,7 @@ In this lab you package three travel tools (`find_flight`, `book_hotel`, `get_fo
 
 ## Prerequisites
 
-This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your workstation is already set up: there is nothing to install. To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
+This lab is a [Jupyter notebook](https://jupyter.org/). To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
 
 Step 2.1 also needs [Node](https://nodejs.org/) 22 or later, to run MCP Inspector with `npx`. It is optional: the rest of the notebook runs without it.
 
@@ -33,12 +33,6 @@ Step 2.1 also needs [Node](https://nodejs.org/) 22 or later, to run MCP Inspecto
 [![Packaging Tools with MCP](https://colab.research.google.com/assets/colab-badge.svg "Open In Colab")]({{ extra.colab_url }}/blob/{{ extra.repo_branch }}/{{ notebook }}){:target="_blank"}
 
 Open the notebook in the way that matches where you are working:
-
-/// tab | Lab workstation
-
-In the JupyterLab file browser, open `granite-agent-workshop/{{ notebook }}`. If JupyterLab isn't running yet, see [Getting Started](../getting-started/README.md#open-jupyterlab).
-
-///
 
 /// tab | Colab
 
@@ -86,32 +80,12 @@ On **Servers**, select **Add Servers** and paste these values:
 
 1. **Command** and **Arguments**:
 
-    /// tab | Lab workstation
-
-    **Command**:
-
-    ```text
-    /root/granite-agent-workshop-tx2026/.venv/bin/python
-    ```
-
-    **Arguments**:
-
-    ```text
-    /root/granite-agent-workshop-tx2026/granite-agent-workshop/notebooks/travel_mcp_server.py
-    ```
-
-    ///
-
-    /// tab | Your own machine
-
     With the virtual environment active, print the two values (first line → **Command**, second → **Arguments**):
 
     ```shell
     python -c "import sys; print(sys.executable)"
     realpath notebooks/travel_mcp_server.py
     ```
-
-    ///
 
 1. **Environment**: leave empty.
 
@@ -161,32 +135,12 @@ Run the notebook up to step 5 so that `travel_agent_mcp_server.py` exists. Then,
 
 1. **Command** and **Arguments**:
 
-    /// tab | Lab workstation
-
-    **Command**:
-
-    ```text
-    /root/granite-agent-workshop-tx2026/.venv/bin/python
-    ```
-
-    **Arguments**:
-
-    ```text
-    /root/granite-agent-workshop-tx2026/granite-agent-workshop/notebooks/travel_agent_mcp_server.py
-    ```
-
-    ///
-
-    /// tab | Your own machine
-
     With the virtual environment active, print the two values (first line → **Command**, second → **Arguments**):
 
     ```shell
     python -c "import sys; print(sys.executable)"
     realpath notebooks/travel_agent_mcp_server.py
     ```
-
-    ///
 
 1. **Environment**: leave empty. The server reads `REPLICATE_API_TOKEN` from the `.env` file in the repository; without it, it uses Ollama with `granite4.2:3b`.
 

@@ -1,5 +1,5 @@
 ---
-title: 2.1 Function Calling Agent
+title: Function Calling Agent
 description: Function Calling Agent
 logo: images/ibm-blue-background.png
 notebook: notebooks/01_Function_Calling_Agent.ipynb
@@ -40,7 +40,7 @@ A common misconception is that the LLM underlying the Agent is able to execute t
 
 ## Prerequisites
 
-This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your workstation is already set up: there is nothing to install. To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
+This lab is a [Jupyter notebook](https://jupyter.org/). To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
 
 ## Lab
 
@@ -48,12 +48,6 @@ This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your wo
 [![Function Calling Agent](https://colab.research.google.com/assets/colab-badge.svg "Open In Colab")]({{ extra.colab_url }}/blob/{{ extra.repo_branch }}/{{ notebook }}){:target="_blank"}
 
 Open the notebook in the way that matches where you are working:
-
-/// tab | Lab workstation
-
-In the JupyterLab file browser, open `granite-agent-workshop/{{ notebook }}`. If JupyterLab isn't running yet, see [Getting Started](../getting-started/README.md#open-jupyterlab).
-
-///
 
 /// tab | Colab
 

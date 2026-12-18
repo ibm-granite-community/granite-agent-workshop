@@ -1,5 +1,5 @@
 ---
-title: 3. Observing Agents
+title: Observing Agents
 description: Instrument an agent and read a trace with Langfuse
 logo: images/ibm-blue-background.png
 notebook: notebooks/02_Agent_Tracing_Observability.ipynb
@@ -9,7 +9,7 @@ notebook: notebooks/02_Agent_Tracing_Observability.ipynb
 
 Once an agent leaves your notebook, print statements stop being an option. Unlike traditional deterministic software, agentic AI systems produce non-deterministic, multi-step behaviors that shift the operational question from "is it up?" to "is it right?" Observability -- capturing rich telemetry and traceability -- is what lets you answer that question in production.
 
-This lab takes the agent from [2.1 Function Calling Agent](../part-02-building-agents/function-calling.md) (`get_stock_price`, `get_current_weather`) and makes every run visible in [Langfuse](https://langfuse.com).
+This lab takes the agent from the [Function Calling Agent](../part-02-building-agents/function-calling.md) lab (`get_stock_price`, `get_current_weather`) and makes every run visible in [Langfuse](https://langfuse.com).
 
 The notebook:
 
@@ -21,9 +21,9 @@ The notebook:
 
 ## Prerequisites
 
-This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your workstation is already set up: there is nothing to install. To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first. The notebook is self-contained, but it helps to complete [2.1 Function Calling Agent](../part-02-building-agents/function-calling.md) first, because this lab instruments the same agent.
+This lab is a [Jupyter notebook](https://jupyter.org/). To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first. The notebook is self-contained, but it helps to complete the [Function Calling Agent](../part-02-building-agents/function-calling.md) lab first, because this lab instruments the same agent.
 
-The notebook needs a running Langfuse and its API keys in `.env`. On the lab workstation, Langfuse is already running at <http://localhost:3000>; if you don't have an account and keys there yet, or you're working elsewhere, follow [Setting up Langfuse](#setting-up-langfuse) first.
+The notebook needs a running Langfuse and its API keys in `.env`: follow [Setting up Langfuse](#setting-up-langfuse) first.
 
 ## Lab
 
@@ -31,12 +31,6 @@ The notebook needs a running Langfuse and its API keys in `.env`. On the lab wor
 [![Agent Observability](https://colab.research.google.com/assets/colab-badge.svg "Open In Colab")]({{ extra.colab_url }}/blob/{{ extra.repo_branch }}/{{ notebook }}){:target="_blank"}
 
 Open the notebook in the way that matches where you are working:
-
-/// tab | Lab workstation
-
-In the JupyterLab file browser, open `granite-agent-workshop/{{ notebook }}`. If JupyterLab isn't running yet, see [Getting Started](../getting-started/README.md#open-jupyterlab).
-
-///
 
 /// tab | Colab
 
@@ -60,26 +54,6 @@ This lab sends traces to a [Langfuse](https://langfuse.com) project. In this sec
 
 ### Get access to Langfuse
 
-/// tab | Lab workstation
-
-Langfuse is already running on the workstation. There is nothing to install: just check that it's up.
-
-1. In the browser, open <http://localhost:3000>. The Langfuse sign-in page should appear.
-
-    /// note | Langfuse doesn't load?
-    If the page doesn't load, Langfuse isn't running. Open a terminal and start it from its directory:
-
-    ```shell
-    cd /root/granite-agent-workshop-tx2026/langfuse
-    sudo docker compose up -d
-    ```
-
-    Wait a minute for the containers to start, then reload <http://localhost:3000>. If it still doesn't load, raise your hand.
-
-    ///
-
-///
-
 /// tab | Self-hosted (local)
 
 Run Langfuse locally with Docker Compose, following the [deployment guide](https://langfuse.com/self-hosting/deployment/docker-compose):
@@ -100,18 +74,13 @@ If you'd rather not run Docker, [create a free account](https://us.cloud.langfus
 
 ///
 
-The steps below show the workstation's Langfuse at <http://localhost:3000>. On Langfuse Cloud, the screens are the same but the URL differs.
+The steps below show a self-hosted Langfuse at <http://localhost:3000>. On Langfuse Cloud, the screens are the same but the URL differs.
 
 ### Sign in
 
-1. On the lab workstation, a Langfuse user was created for you before the lab. On the Langfuse sign-in page at <http://localhost:3000>, sign in with the email and password from your lab instructions.
-
-    /// note | Still need to create an account?
-    If you don't have a Langfuse user yet, or you're using your own Langfuse or Langfuse Cloud, create one: on the sign-in page, click **No account yet? Sign up**, then enter your name, email and a password. This account exists only in the Langfuse instance you are using.
+1. On the Langfuse sign-in page at <http://localhost:3000>, create a user and sign in: click **No account yet? Sign up**, then enter your name, email and a password. This account exists only in the Langfuse instance you are using.
 
     ![Langfuse sign-in page with the Sign up link](../images/observing-agents/langfuse_sign_up.png)
-
-    ///
 
 ### Create an organization and a project
 

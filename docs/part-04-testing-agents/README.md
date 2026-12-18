@@ -1,5 +1,5 @@
 ---
-title: 4. Testing Agents
+title: Testing Agents
 description: Test a Granite agent's final answers, tool calls, multi-turn behavior and latency
 logo: images/ibm-blue-background.png
 notebook: notebooks/03_Agent_Evaluation.ipynb
@@ -59,9 +59,9 @@ The multi-turn test in the notebook is scripted. Step 7 also explains the next l
 
 ## Prerequisites
 
-This lab is a [Jupyter notebook](https://jupyter.org/). At the workshop, your workstation is already set up: there is nothing to install. To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
+This lab is a [Jupyter notebook](https://jupyter.org/). To run it on your own machine or in Colab, complete [Getting Started](../getting-started/README.md) first.
 
-The notebook is self-contained, but it helps to complete [2.1 Function Calling Agent](../part-02-building-agents/function-calling.md) first, because this lab tests the same kind of agent. It runs Granite on Ollama (`granite4.2:3b`) when the model is available locally, and on [Replicate](https://replicate.com) otherwise: see [Setting up Replicate](../part-01-access-the-model/README.md#setting-up-replicate).
+The notebook is self-contained, but it helps to complete the [Function Calling Agent](../part-02-building-agents/function-calling.md) lab first, because this lab tests the same kind of agent. It runs Granite on Ollama (`granite4.2:3b`) when the model is available locally, and on [Replicate](https://replicate.com) otherwise: see [Setting up Replicate](../part-01-access-the-model/README.md#setting-up-replicate).
 
 /// warning | Results vary between runs
 The model can phrase an answer differently, or pass an optional parameter on one run and not on the next. Run a failing test again before you conclude that the agent is broken, and compare pass rates across several runs.
@@ -73,12 +73,6 @@ The model can phrase an answer differently, or pass an optional parameter on one
 [![Testing Agents](https://colab.research.google.com/assets/colab-badge.svg "Open In Colab")]({{ extra.colab_url }}/blob/{{ extra.repo_branch }}/{{ notebook }}){:target="_blank"}
 
 Open the notebook in the way that matches where you are working:
-
-/// tab | Lab workstation
-
-In the JupyterLab file browser, open `granite-agent-workshop/{{ notebook }}`. If JupyterLab isn't running yet, see [Getting Started](../getting-started/README.md#open-jupyterlab).
-
-///
 
 /// tab | Colab
 
